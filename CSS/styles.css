@@ -10,16 +10,20 @@ body {
 
 .gallery {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 24px;
   list-style-type: none;
+  padding-left: 0;
 }
 
 img {
   width: 360px;
   height: 200px;
   display: block;
-  transition: transform 250ms ease, box-shadow 250ms ease;
+  transition:
+    transform 250ms ease,
+    box-shadow 250ms ease;
 }
 
 img:hover {
