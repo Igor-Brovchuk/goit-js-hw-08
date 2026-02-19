@@ -4,12 +4,8 @@
 
 body {
   background: #fff;
-}
-
-img {
-  width: 360px;
-  height: 300px;
-  display: block;
+  max-width: 1440px;
+  margin: 0 auto;
 }
 
 .gallery {
@@ -17,4 +13,19 @@ img {
   flex-wrap: wrap;
   gap: 24px;
   list-style-type: none;
+}
+
+img {
+  width: 360px;
+  height: 200px;
+  display: block;
+  transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+img:hover {
+  transform: scale(1.04);
+}
+
+.basicLightbox {
+  background: rgba(46, 47, 66, 0.8);
 }
